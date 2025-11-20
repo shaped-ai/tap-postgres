@@ -416,6 +416,7 @@ class PostgresLogBasedStream(SQLStream):
             value = column.get("value")
             if value is None:
                 return None
+
             return psycopg2.extensions.STRINGARRAY(value, cursor)
 
         # Handle null values explicitly.
